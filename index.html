@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover" />
+  <title>Leonardo Wiese — Meta & Google Ads</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Turn clicks into predictable profit — campaigns that deliver real returns. +4.8x ROI average." />
+  <style>
+    :root{
+      --black:#000;
+      --white:#fff;
+      --blue:#007BFF;
+      --orange:#FF7A00;
+      --max-width:1100px;
+      --radius:1rem;
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      margin:0; color:var(--black); background:linear-gradient(180deg,var(--white),#f7f9fc); -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale; font-size:16px; line-height:1.45;
+    }
+    a{color:inherit; text-decoration:none}
+    .container{max-width:var(--max-width); margin:0 auto; padding:1.5rem;}
+
+    /* Header */
+    header{position:sticky; top:0; z-index:60; backdrop-filter: blur(6px); background:linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,255,255,0.6)); box-shadow:0 6px 18px rgba(12,12,20,0.06);} 
+    .nav{display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:0.75rem 0}
+    .brand{display:flex;align-items:center;gap:.6rem}
+    .brand .logo{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--orange));display:flex;align-items:center;justify-content:center;color:var(--white);font-weight:700}
+    .navlinks{display:flex;gap:1rem;align-items:center}
+    .cta-small{padding:.45rem .7rem;border-radius:.5rem;background:var(--blue);color:#fff;font-weight:600;border:none;cursor:pointer}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:2.5rem;align-items:center;padding:3.2rem 0}
+    .hero-left h1{font-size:clamp(1.6rem,4.2vw,2.4rem);margin:0 0 .6rem;line-height:1.02}
+    .accent{color:var(--blue);}
+    .sub{color:#1f2b38;margin-bottom:1.4rem;font-weight:500}
+    .hero-hero-kpi{display:flex;gap:1rem;flex-wrap:wrap}
+    .kpi{background:var(--white);border-radius:.8rem;padding:.8rem 1rem;box-shadow:0 6px 18px rgba(12,12,20,0.04);min-width:170px}
+    .kpi strong{display:block;font-size:1.05rem}
+    .hero-right{align-self:stretch}
+    .card{background:linear-gradient(180deg,#fff,#fbfdff);border-radius:1rem;padding:1.2rem;box-shadow:0 18px 40px rgba(11,12,14,0.06)}
+
+    /* Sections */
+    section{padding:2.6rem 0}
+    h2.section-title{font-size:1.25rem;margin:0 0 1rem}
+    .about-grid{display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap}
+    .about-left{flex:1;min-width:240px}
+    .about-right{width:320px}
+    .trusts{display:flex;gap:.8rem;flex-wrap:wrap}
+    .trust-badge{background:var(--glass);padding:.5rem .7rem;border-radius:.7rem;font-weight:600}
+
+    /* Benefits cards */
+    .grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+    .card-benefit{padding:1rem;border-radius:.8rem;background:linear-gradient(180deg,#fff,#f8fbff);box-shadow:0 8px 30px rgba(12,12,20,0.04)}
+    .card-benefit h3{margin:0 0 .4rem;font-size:1.05rem}
+    .card-benefit p{margin:0;color:#4d5a6b}
+
+    /* Testimonials */
+    .testi-row{display:flex;gap:1rem;flex-wrap:wrap}
+    .testi{flex:1;min-width:220px;background:#fff;padding:1rem;border-radius:.9rem;box-shadow:0 8px 28px rgba(11,12,14,0.04)}
+    .stars{color:var(--orange);font-weight:700}
+
+    /* Offer */
+    .offer{display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap}
+    .offer-left{flex:1}
+    .offer-right{min-width:260px}
+    .guarantee{background:linear-gradient(90deg,var(--blue),var(--orange));color:#fff;padding:.8rem;border-radius:.9rem;font-weight:700}
+
+    /* FAQ */
+    .faq{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    .faq-item{background:#fff;padding:1rem;border-radius:.8rem}
+
+    /* Footer */
+    footer{padding:2rem 0;border-top:1px solid rgba(12,12,20,0.04);}
+    .socials{display:flex;gap:.8rem}
+
+    /* Buttons */
+    .big-cta{display:inline-block;padding:.9rem 1.2rem;border-radius:999px;background:var(--orange);color:#fff;font-weight:800;box-shadow:0 8px 30px rgba(255,122,0,0.18);border:none;cursor:pointer}
+    .outline-cta{padding:.7rem 1rem;border-radius:.7rem;border:2px solid var(--blue);color:var(--blue);font-weight:700;background:transparent}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .grid-cards{grid-template-columns:repeat(2,1fr)}
+      .container{padding:1rem}
+    }
+    @media (max-width:600px){
+      .grid-cards{grid-template-columns:1fr}
+      .faq{grid-template-columns:1fr}
+    }
+    @media (max-width:420px){
+      body{font-size:15px}
+      .hero{padding:2rem 0}
+      .brand .logo{width:40px;height:40px}
+      header .nav{padding:.6rem 0}
+    }
+
+    /* small animations */
+    .fade-up{transform:translateY(8px);opacity:0;transition:all .6s cubic-bezier(.2,.9,.2,1)}
+    .inview{transform:none;opacity:1}
+    .btn-raise{transition:transform .18s ease, box-shadow .18s ease}
+    .btn-raise:hover{transform:translateY(-4px)}
+
+    /* accessibility focus */
+    button:focus, a:focus{outline:3px solid rgba(0,123,255,0.18);outline-offset:3px}
+  </style>
+</head>
+<body>
+  <header>
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo">
+        <img src="/imglogo.jpg" alt="Leonardo Wiese Logo" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+      </div>
+      <div>
+        <div style="font-weight:700">Leonardo Wiese</div>
+        <div style="font-size:.85rem;color:#445">Meta & Google Ads</div>
+      </div>
+    </div>
+    <nav class="navlinks" aria-label="Primary">
+      <a class="nav-link" href="#results">Results</a>
+      <a class="nav-link" href="#offer">Offer</a>
+      <a class="nav-link" href="#faq">FAQ</a>
+      <a class="cta-small" href="https://www.instagram.com/wiese_ads" target="_blank" rel="noopener">💬 Free Quote</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-left">
+        <h1 id="hero-title">Turn clicks into predictable profit — campaigns that deliver <span class="accent">real returns</span>.</h1>
+        <p class="sub">Businesses working with me average a <strong>+4.8x ROI</strong> on their ad spend.</p>
+        <div class="hero-hero-kpi">
+          <div class="kpi fade-up inview">
+            <strong>180+ clients</strong>
+            <span>served across niches</span>
+          </div>
+          <div class="kpi fade-up inview">
+            <strong>R$12.4M+</strong>
+            <span>in verified sales</span>
+          </div>
+          <div class="kpi fade-up inview">
+            <strong>+4.8x</strong>
+            <span>average ROI</span>
+          </div>
+        </div>
+        <div style="margin-top:1.2rem">
+          <a class="big-cta btn-raise" href="https://www.instagram.com/wiese_ads" target="_blank" rel="noopener">💬 Get Your 100% Free Quote — Click Here</a>
+        </div>
+      </div>
+
+      <aside class="hero-right">
+        <div class="card" role="region" aria-label="Quick pitch">
+          <h3 style="margin:0 0 .6rem">How I deliver results</h3>
+          <p style="margin:0 0 1rem">I combine high-converting copy, funnel tracking, and aggressive optimization loops. Clients typically see <strong>3x revenue growth in 60 days</strong> with improved ROAS and lower CPA.</p>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+            <a class="outline-cta" href="https://www.instagram.com/wiese_ads" target="_blank" rel="noopener">Free Audit — DM Now</a>
+            <a class="outline-cta" href="#results">See Results</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- AUTHORITY -->
+    <section id="about">
+      <h2 class="section-title">About Leonardo</h2>
+      <div class="about-grid">
+        <div class="about-left">
+          <p style="margin-top:0;">I’ve managed over <strong>180 clients</strong> and generated more than <strong>R$12.4M</strong> in verified online sales using Meta & Google Ads. I focus on measurable KPIs and clean tracking — not vanity metrics.</p>
+
+          <div style="margin-top:1rem" class="trusts">
+            <div class="trust-badge">Verified Sales: R$12.4M+</div>
+            <div class="trust-badge">Avg ROI: +4.8x</div>
+            <div class="trust-badge">Clients: 180+</div>
+          </div>
+
+          <div style="margin-top:1rem">
+            <a class="big-cta btn-raise" href="https://www.instagram.com/wiese_ads" target="_blank" rel="noopener">💬 Get Your 100% Free Quote — Click Here</a>
+          </div>
+        </div>
+        <div class="about-right">
+          <div style="background:linear-gradient(180deg,#fff,#fbfdff);padding:1rem;border-radius:1rem;box-shadow:0 12px 35px rgba(11,12,14,0.06)">
+            <strong>Industries:</strong>
+            <ul style="margin:.6rem 0;padding-left:1rem">
+              <li>Restaurants — +R$50k/mo case studies</li>
+              <li>Gyms — +50 new clients / mo (example)</li>
+              <li>Retail & e‑commerce — scalable ROAS playbooks</li>
+            </ul>
+            <small style="color:#5b6b7a">High-performance creative, bid strategies, and conversion funnels.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section id="benefits">
+      <h2 class="section-title">What My Service Does for You</h2>
+      <div class="grid-cards">
+        <div class="card-benefit fade-up inview">
+          <h3>+3x average revenue growth in 60 days</h3>
+          <p>Fast optimization loops and offer testing to scale purchases rapidly.</p>
+        </div>
+        <div class="card-benefit fade-up inview">
+          <h3>Up to 70% less wasted ad spend</h3>
+          <p>Strict negative audiences, creative fatigue controls, and bid automation.</p>
+        </div>
+        <div class="card-benefit fade-up inview">
+          <h3>Weekly reports — real performance data</h3>
+          <p>Clear KPIs: CAC, LTV, ROAS, and conversion rates reported weekly.</p>
+        </div>
+      </div>
+      <div style="margin-top:1rem">
+        <a class="big-cta btn-raise" href="https://www.instagram.com/wiese_ads" target="_blank" rel="noopener">💬 Get Your 100% Free Quote — Click Here</a>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="results">
+      <h2 class="section-title">Real Results</h2>
+      <p>Restaurants, gyms, and stores have added up to <strong>R$50,000/month</strong> with my ad strategies.</p>
+      <div class="testi-row" style="margin-top:1rem">
+        <article class="testi">
+          <div class="stars">★★★★★</div>
+          <p style="margin:.6rem 0"><strong>"We added R$50k in profit in 30 days — ad spend scaled by 2.6x and CPA dropped 38%."</strong></p>
+          <small style="color:#5b6b7a">— Restaurant Owner, São Paulo</small>
+        </article>
+        <article class="testi">
+          <div class="stars">★★★★★</div>
+          <p style="margin:.6rem 0"><strong>"50 new active members in the first month, average LTV up 2.1x."</strong></p>
+          <small style="color:#5b6b7a">— Gym Owner, Rio de Janeiro</small>
+        </article>
+        <article class="testi">
+          <div class="stars">★★★★★</div>
+          <p style="margin:.6rem 0"><strong>"ROAS went from 1.2x to 5.4x after the funnel rebuild."</strong></p>
+          <small style="color:#5b6b7a">— Ecommerce Manager, Brazil</small>
+        </article>
+      </div>
+
+      <div style="margin-top:1rem">
+        <a class="big-cta btn-raise" href="https://www.instagram.com/wiese_ads" target="_blank" rel="noopener">💬 Get Your 100% Free Quote — Click Here</a>
+      </div>
+    </section>
+
+    <!-- OFFER -->
+    <section id="offer">
+      <h2 class="section-title">Offer & Guarantee</h2>
+      <div class="offer">
+        <div class="offer-left">
+          <p style="margin:0">Try my service for <strong>14 days</strong> — if you don’t see real results, you get <strong>100% of your money back</strong>. Optional: get a <strong>free ad audit</strong> that highlights 3 immediate growth opportunities.</p>
+          <ul style="margin:.8rem 0 0 1.1rem;padding:0">
+            <li>14-day performance guarantee</li>
+            <li>Free audit: 3 quick-win recommendations</li>
+            <li>Dedicated weekly reporting</li>
+          </ul>
+        </div>
+        <div class="offer-right">
+          <div class="guarantee">Guaranteed: 14‑day risk-free trial</div>
+          <div style="margin-top:.8rem">
+            <a class="big-cta btn-raise" href="https://www.instagram.com/wiese_ads" target="_blank" rel="noopener">📊 Schedule your free ad audit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <h2 class="section-title">FAQ</h2>
+      <div class="faq">
+        <div class="faq-item">
+          <strong>Does this work for any type of business?</strong>
+          <p style="margin:.6rem 0">Yes — tested on 180+ clients across restaurants, gyms, retail, and B2C e‑commerce. We adapt offers and funnels to the vertical.</p>
+        </div>
+        <div class="faq-item">
+          <strong>Do I need a large ad budget?</strong>
+          <p style="margin:.6rem 0">No — typical starting budgets range from R$1,500 to R$15,000 / month. We prioritize scalable tests and ROI-positive creatives.</p>
+        </div>
+        <div class="faq-item">
+          <strong>When can I expect results?</strong>
+          <p style="margin:.6rem 0">Most clients see measurable uplift within 30–60 days; many hit break-even earlier with optimized offers and creatives.</p>
+        </div>
+        <div class="faq-item">
+          <strong>How are results measured?</strong>
+          <p style="margin:.6rem 0">We track CAC, ROAS, LTV, and conversion funnels with server-side events and UTM-validated reporting.</p>
+        </div>
+      </div>
+      <div style="margin-top:1rem">
+        <a class="big-cta btn-raise" href="https://www.instagram.com/wiese_ads" target="_blank" rel="noopener">💬 Get Your 100% Free Quote — Click Here</a>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section style="text-align:center;padding:2.4rem 0">
+      <h2>This is your chance to scale your sales this month — click below and let’s talk.</h2>
+      <div style="margin-top:1rem">
+        <a class="big-cta btn-raise" href="https://www.instagram.com/wiese_ads" target="_blank" rel="noopener">💬 Get Your 100% Free Quote — Click Here</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap">
+      <div>© 2025 Leonardo Wiese — All Rights Reserved.</div>
+      <div class="socials">
+        <a href="https://www.instagram.com/wiese_ads" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+        <a href="https://wa.me/5547997780819?text=I%20want%20to%20know%20more%20about%20your%20services" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Simple in-view animation
+    const observer = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting) e.target.classList.add('inview');
+      })
+    },{threshold:.08});
+    document.querySelectorAll('.fade-up').forEach(el=>observer.observe(el));
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', (ev)=>{
+        ev.preventDefault();
+        const t = document.querySelector(a.getAttribute('href'));
+        if(t) t.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    });
+
+    // small accessibility: allow keyboard enter on logo to go to top
+    document.querySelector('.brand .logo').setAttribute('tabindex','0');
+    do
